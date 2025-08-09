@@ -1,0 +1,107 @@
+/* Fondo con imagen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('imagenes/fondo_carrera.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Encabezado */
+header {
+    background-color: rgba(0, 0, 0, 0.8);
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 80px;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+/* Menú */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.activo {
+    background-color: gold;
+    color: black;
+    border-radius: 5px;
+}
+/* Contenido principal */
+main {
+    background-color: rgba(0, 0, 0, 0.7);
+    margin: 20px auto;
+    max-width: 800px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#imagen-carrera {
+    display: block;
+    margin: 20px auto;    /* Centrar horizontalmente */
+    width: 200px;         /* Tamaño más pequeño */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease; /* Para animación */
+}
+
+#imagen-carrera:hover {
+    transform: scale(1.1); /* Se agranda al pasar el mouse */
+}
+
+
+
+/* Estilo para el video */
+#cenavideo {
+    width: 350px;       /* Ancho del video */
+    height: auto;       /* Ajusta la altura proporcionalmente */
+    border: 3px solid #FFD700; /* Borde dorado */
+    border-radius: 10px; /* Bordes redondeados */
+    display: block;     /* Para poder centrarlo */
+    margin: 10px auto;  /* Centrarlo horizontalmente */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Sombra elegante */
+
+}
+
+#pece {
+    display: block;
+    margin: 20px auto;    /* Centrar horizontalmente */
+    width: 200px;         /* Tamaño más pequeño */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease; /* Para animación */
+}
+
+#pece:hover {
+    transform: scale(1.1); /* Se agranda al pasar el mouse */
+}
+
+h2 {
+    color: gold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.8);
+    margin-top: 20px;
+}

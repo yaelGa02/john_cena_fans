@@ -1,0 +1,107 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo y fuente */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #000, #1a1a1a);
+    color: white;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #ff4500;
+}
+
+.logo {
+    width: 100px;
+    display: block;
+    margin: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.activo {
+    background-color: gold;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Tabla de logros */
+.tabla-logros {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background-color: #ff7f50;
+}
+
+thead th {
+    padding: 10px;
+    color: white;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #2a2a2a;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #1a1a1a;
+}
+
+tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #444;
+}
+
+#imagen-logros {
+    display: block;
+    margin: 20px auto;    
+    width: 200px;         
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease; 
+}
+
+#imagen-logros:hover {
+    transform: scale(1.1); /* Se agranda al pasar el mouse */
+}
+
+
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ff4500;
+    margin-top: 30px;
+}

@@ -1,0 +1,89 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo degradado */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #000428, #004e92);
+    color: white;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+}
+
+.logo {
+    width: 80px;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 2em;
+    color: gold;
+}
+
+/* Menú de navegación */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.activo {
+    background-color: gold;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Sección de introducción */
+.intro {
+    text-align: center;
+    padding: 30px;
+}
+
+.foto-principal {
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 15px;
+    border: 3px solid gold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: rgba(0,0,0,0.8);
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: gold;
+    text-decoration: none;
+}
+
+
+
+
+
+@media(max-width:500px){
+    nav ul{
+        flex-direction: colum;
+        align-items: center;/*alinea los datos al centro de la pantalla*/
+    }
+}
